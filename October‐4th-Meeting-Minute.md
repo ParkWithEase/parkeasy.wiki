@@ -2,12 +2,12 @@
 
 ## Attendance
 
-Khuc Nguyen (Tano)
+Khuc Nguyen (Tano)  
 Hieu Le  
 Jason Zhu  
 Edwin Duong  
 Hritik Punj  
-Harkeerat Mayall
+Harkeerat Mayall  
 
 ## Agenda
 
@@ -36,7 +36,7 @@ Harkeerat Mayall
 
 ## Progress Tracking
 
-WIP Webapp design (yeah this will take a while, designing is not easy)
-WIP Android app design
-Svelte implementation for what we already have is going. Password reset page is going PR soon
-Android UI for login is in PR
+WIP Webapp design (yeah this will take a while, designing is not easy)  
+WIP Android app design  
+Svelte implementation for what we already have is going. Password reset page is going PR soon  
+Android UI for login is in PR  
