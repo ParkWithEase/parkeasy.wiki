@@ -1,1 +1,0 @@
-These are meeting minutes note.
