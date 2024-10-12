@@ -16,8 +16,8 @@ We will try to have 80% of the branch coverage.
 Here are the tests that we plan for this layer:
 - Unit Test: we want to test every component of the backend individually to make sure they work as intended. This includes services, repository implementation and API route.
 - Integration Test: We have 2 type of integration test:
- - We have repository tests to make sure that these repositories work correctly together with the external services.
- - We have integration route testing, in which we test the entire route from the HTTP layer down to service and repository layers. This makes sure that all components in the path meets the specification.
+  - We have repository tests to make sure that these repositories work correctly together with the external services.
+  - We have integration route testing, in which we test the entire route from the HTTP layer down to service and repository layers. This makes sure that all components in the path meets the specification.
 - Load Testing: We do load test to benchmark the performance of fully integrated route.  
 
 Frontend:
