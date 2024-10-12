@@ -13,9 +13,19 @@ Backend:
 We plan to have 100% methods coverage and 80% line coverage.
 We will try to have 80% of the branch coverage.
 
+Here are the tests that we plan for this layer:
+- Unit Test: we want to test every component of the backend individually to make sure they work as intended. This includes services, repository implementation and API route.
+- Integration Test: We have 2 type of integration test:
+ - We have repository tests to make sure that these repositories work correctly together with the external services.
+ - We have integration route testing, in which we test the entire route from the HTTP layer down to service and repository layers. This makes sure that all components in the path meets the specification.
+- Load Testing: We do load test to benchmark the performance of fully integrated route.  
+
 Frontend:
 We plan to have 100% page coverage, meaning that each page would have its own unit test and 100% methods coverage.
 For line coverage, we are also aiming at 80%
+
+- Unit Test: We have a unit test to see if components are rendered correctly on a page and whether components appear or disappear when certain user events are triggered on that single page.
+- System Test: We need end-to-end tests that simulate real user interaction against a real backend to see if the system works as a whole.
 
 ## Tools
 - [Testcontainer](https://testcontainers.com/): providing throwaway, lightweight instances of databases, message brokers, web browsers, or just about anything that can run in a Docker container to run unit test against real dependencies
