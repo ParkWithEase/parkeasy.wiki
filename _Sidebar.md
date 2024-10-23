@@ -14,5 +14,5 @@ Documentation
   * [September 27th](https://github.com/ParkWithEase/parkeasy/wiki/Meetings-September%E2%80%9027th)
   * [October 4th](https://github.com/ParkWithEase/parkeasy/wiki/Meetings-October%E2%80%904th)
 * Sprint Worksheets
-  * [Sprint 1 Worksheet](https://github.com/ParkWithEase/parkeasy/wiki/Sprint-1-Worksheet)
-  * [Sprint 2 Worksheet](https://github.com/ParkWithEase/parkeasy/wiki/Sprint-2-Worksheet)
+  * [Sprint 1](https://github.com/ParkWithEase/parkeasy/wiki/Sprint-1-Worksheet)
+  * [Sprint 2](https://github.com/ParkWithEase/parkeasy/wiki/Sprint-2-Worksheet)
