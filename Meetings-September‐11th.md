@@ -51,7 +51,7 @@ Harkeerat Mayall
 
 ## Progress Tracking
 
-Architecture diagram finalized  
-Core feature finalized  
+DONE Architecture diagram finalized  
+DONE Core feature finalized  
 WIP slides deck  
 WIP user stories and acceptance criteria
