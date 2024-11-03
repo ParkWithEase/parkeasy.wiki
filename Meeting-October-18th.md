@@ -35,8 +35,8 @@ Harkeerat Mayall
 
 ## Progress Tracking
 Web redesign done  
-WIP Web new look implementation
-WIP Web hook up car endpoint
-WIP Android hook up car endpoint
-WIP Parking spot listing
-WIP CD pipeline for backend
+WIP Web new look implementation  
+WIP Web hook up car endpoint  
+WIP Android hook up car endpoint  
+WIP Parking spot listing  
+WIP CD pipeline for backend  
