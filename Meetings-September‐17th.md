@@ -35,7 +35,7 @@ Harkeerat Mayall
 
 ## Progress Tracking
 
-slides deck is done  
+DONE slides deck
 WIP github repo setup
 WIP database schema (tables)  
 WIP sprint 1 task preparation
