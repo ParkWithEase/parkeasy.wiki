@@ -36,7 +36,7 @@ Harkeerat Mayall
 
 ## Progress Tracking
 
-API finalized for now (automatically documented by Huma)  
+DONE API finalized for now (automatically documented by Huma)  
 WIP Webapp design  
 WIP Android app design  
 WIP `/auth`, `/user` endpoints
