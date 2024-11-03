@@ -10,6 +10,6 @@
 
 # Show Off
 
-# Feature progress
+# Feature Progress
 
-# Continuous Deployment setup
+# Continuous Deployment Setup
