@@ -30,7 +30,7 @@ Harkeerat Mayall
 
 ## Progress Tracking
 
-`/auth`, `/user` endpoints done  
+DONE `/auth`, `/user` endpoints
 WIP Webapp design  
 WIP Android app design  
 WIP `/spots` endpoints
