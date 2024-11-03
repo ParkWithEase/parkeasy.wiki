@@ -34,7 +34,7 @@ Harkeerat Mayall
 6. Hook up car endpoint (Tano, will ask Hieu for support if needed)
 
 ## Progress Tracking
-DONE Web redesign
+DONE Web redesign  
 WIP Web new look implementation  
 WIP Web hook up car endpoint  
 WIP Android hook up car endpoint  
