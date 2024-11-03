@@ -40,7 +40,7 @@ Harkeerat Mayall
 
 DONE Backend C/D is online  
 DONE Web frontend C/D is online  
-DONE Web front-end car API hook-up is 
+DONE Web front-end car API hook-up is  
 WIP Web front-end parking spot listing and map  
 WIP Android front-end map  
 WIP The parking spot listing design is pretty much finalized  
