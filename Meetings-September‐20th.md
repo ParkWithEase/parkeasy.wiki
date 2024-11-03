@@ -47,7 +47,7 @@ Harkeerat Mayall
 
 ## Progress Tracking
 
-Github is setup  
-Github issues created  
+DONE Github is setup  
+DONE Github issues created  
 WIP database tables  
 WIP API
