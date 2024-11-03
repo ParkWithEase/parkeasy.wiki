@@ -1,4 +1,4 @@
-# Meeting Minute September 22nd
+# Meeting Minute October 4th
 
 ## Attendance
 
@@ -38,5 +38,5 @@ Harkeerat Mayall
 
 WIP Webapp design (yeah this will take a while, designing is not easy)  
 WIP Android app design  
-Svelte implementation for what we already have is going. Password reset page is going PR soon  
-Android UI for login is in PR  
+WIP Svelte implementation for what we already have is going. Password reset page is going PR soon  
+PR Android UI for login is in PR  
