@@ -38,7 +38,7 @@ Harkeerat Mayall
 
 ## Progress Tracking
 WIP Parking spot listing   
-WIP Android user profile page
-WIP hook up car API endpoint for both front-end 
-WIP Web front-end redesign
+WIP Android user profile page  
+WIP hook up car API endpoint for both front-end   
+WIP Web front-end redesign  
 
