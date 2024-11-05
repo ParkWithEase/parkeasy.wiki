@@ -10,7 +10,7 @@ We also kept all unit and integration tests for the Backend. Running all backend
 We haven't created another test plan as we only have one (pre) release type.
 
 # Not Testing
-![image](https://github.com/user-attachments/assets/c4c97f08-d13a-44d3-a1a6-b64b9b632ca0)
+![image](https://github.com/user-attachments/assets/c45cedd3-4bcf-4f6d-9aba-9164f592ec02)
 
 1. Web frontend
 2. Android fronend
