@@ -11,7 +11,7 @@ We haven't created another test plan as we only have one (pre) release type.
 
 # Not Testing
 ![image](https://github.com/user-attachments/assets/c45cedd3-4bcf-4f6d-9aba-9164f592ec02)
-
+![Backend Coverage](https://hackmd.io/_uploads/ByiUMfvZkg.png)
 1. Web frontend
 2. Android fronend
 3. Backend
