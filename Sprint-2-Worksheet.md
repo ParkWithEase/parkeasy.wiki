@@ -152,7 +152,7 @@ Deployment to staging environment is run on every push to main.
 ## Deployment target
 - Backend
   - Deployed automatically as the container [`ghcr.io/parkwithease/parkserver`](https://github.com/ParkWithEase/parkeasy/pkgs/container/parkserver).
-  - Container is picked up by render.com and deployed [here](https://parkstaging.onrender.com/docs)
+  - Container is picked up by render.com and deployed [(/docs)](https://parkstaging.onrender.com/docs)
 - Frontend:
   - Automatically push to Cloudflare Pages, available at: https://parkstaging.pages.dev
   - We don't use a container for this, as we have to add certain secrets/configuration (ie. API Keys, API server location) which are coded into the build result and cannot be modified at runtime. This makes containers impractical as it is not possible to reuse the container anywhere but the target deployment host.
