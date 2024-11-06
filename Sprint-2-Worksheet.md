@@ -138,8 +138,10 @@ I wrote the initial repository, service, and route layers for end points related
 - Parking spot listing for android
     - Create parking spot without availability
     - Viewing parking spot info without availability
-    > [!NOTE]
-    >  Android app doesn't support creating parking spot with availability yet so user wouldn't be able to see it on the map.
+
+> [!NOTE]
+> Android app doesn't support creating parking spot with availability yet so user wouldn't be able to see it on the map.
+
 - Editing and deleting a parking spot are *not* availabile yet.
 - The following are Web UI only (no backend yet):
     - Viewing a list of leasing transaction per parking spot
