@@ -20,3 +20,4 @@ Documentation
 * Sprint Worksheets
   * [Sprint 1](https://github.com/ParkWithEase/parkeasy/wiki/Sprint-1-Worksheet)
   * [Sprint 2](https://github.com/ParkWithEase/parkeasy/wiki/Sprint-2-Worksheet)
+  * [Sprint 3](https://github.com/ParkWithEase/parkeasy/wiki/Sprint-3-Worksheet)
