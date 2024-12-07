@@ -40,7 +40,14 @@ We use Zero Threat AI to run security scan on the front-end. This is what we fou
 
 ## CI/CD
 * Here is the [link](https://github.com/ParkWithEase/parkeasy/tree/main/.github/workflows) to our CI/CD setup.
-* 
+* We have different pipelines for each component in the repository and will only run if said component is modified. Merging will only be done if all CI passes.
+* These tests are run for each modified component:
+    * Linting tests
+    * Unit/integration tests
+    * Build tests
+    * Formatting tests
+* All of the tests mentioned above can be run manually on the command line on developers' machines.
+* The pipelines are run on GitHub Hosted Runners: `ubuntu-latest`.
 
 <details>
 
