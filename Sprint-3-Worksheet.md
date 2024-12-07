@@ -1,1 +1,80 @@
-## place holder
+# Worksheet 3
+## Load Testing
+
+## Security Analysis
+### Backend
+We selected [GitHub CodeQL](https://codeql.github.com) as our static vulnerability analysis tool of choice.
+
+This tool is run using GitHub Actions as part of our CI pipeline, the workflow can be found [here](https://github.com/ParkWithEase/parkeasy/blob/40b1fb12f5b8db2dbbe171f666f16cc5866dc208/.github/workflows/backend.yaml#L149-L183).
+
+The only problem found was "useless assignments". You can see "Example issue" for details on this. This was not an issue for us, as all of these occured in auto-generated code for DB hooks, of which we don't even use in the first place.
+
+<details>
+
+<summary>CodeQL Run Log</summary>
+    
+![image](https://hackmd.io/_uploads/HykIVEZVJx.png)
+
+</details>
+
+<details>
+
+<summary>Reports (closed)</summary>
+
+![image](https://hackmd.io/_uploads/BJk3REZEJg.png)
+
+</details>
+
+<details>
+
+<summary>Example issue</summary>
+    
+![image](https://hackmd.io/_uploads/HJqWCNbV1e.png)
+
+</details>
+
+
+### Frontend
+We use Zero Threat AI to run security scan on the front-end. This is what we found
+
+
+## CI/CD
+* Here is the [link](https://github.com/ParkWithEase/parkeasy/tree/main/.github/workflows) to our CI/CD setup.
+* 
+
+<details>
+
+<summary>CD example</summary>
+
+![image](https://hackmd.io/_uploads/ryg7s94Z41l.png)
+![image](https://hackmd.io/_uploads/S1--j4bEkl.png)
+![image](https://hackmd.io/_uploads/BynXj4ZNJx.png)
+
+</details>
+
+<details>
+
+<summary>CI example</summary>
+
+![image](https://hackmd.io/_uploads/HJi1sEW4Jl.png)
+![image](https://hackmd.io/_uploads/ryyXjVWNJg.png)
+![image](https://hackmd.io/_uploads/SklOj4ZEJg.png)
+
+</details>
+
+## Thoughts
+* In term of tools choice:
+    * It tooks a lot of time to learn Go and Svelte. This leads to bad code design at the beginning, which requires refactoring later on. This hinders our throughput of rolling out new features. In hindsight, we could have considered architecting the backend to use microservices so the back end implementation of each feature is not coupled with a specific language. This change will allow each developer to use the backend language they are most familiar with.
+
+* In term features:
+    *  We did not have time to throughly design these frontends for seamless usability. As such, the features end up a bit different between Android and Web front end. We can consider resdesigning the availability table and the map so that it works the same between 2 ends.
+    * 2 front ends require more work than we have thought and we end up having to remove some features. Having said that, we still spent a lot of time researching for those features, which could have been used to put more work on other features. We could have scoped our features better by making it smaller.
+
+## Other thoughts
+* We should have been mindful about the amount of time and dedication needed for frontend development early on. We underestimated this and it caused for our UI to less polished and visually appealing then it could have been. Our group consisted of only one member who was enthusiastic about frontend development and initially, we thought we could get away with the single developer handling **BOTH** the frontend development on our web and adroid app. A week into the first sprint, we quickly realized how wrong of an assumption we made. If we assigned more dedicated frontend roles to our group members early on, we could have better balanced our development efforts between our frontend and backend.
+* We did not go deep enough into CI/CD and deployment in class. It would be nice to have a workshop in class, going over best practices and an example setup from scratch to help bring those who have zero experience in this aspect up to speed.
+
+## A+ Tier feature
+Added load tests for user creating, getting profie, and all car endpoints in CI pipeline. We ran load tests using k6, a lightweight tool written in Go, for all of our endpoints.
+Since, creating a parkingspot requires geocoding of addresses using an external API(Geocodio), we decided not to include that test in pipeline as we only get 2500 requests a day for Geocodio. Since, searching and booking endpoints can not be tested without creating parking spots, we decided not to include those in the pipeline either.
+https://github.com/ParkWithEase/parkeasy/tree/main/k6
