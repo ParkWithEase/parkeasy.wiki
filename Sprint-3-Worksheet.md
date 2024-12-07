@@ -35,7 +35,16 @@ The only problem found was "useless assignments". You can see "Example issue" fo
 
 
 ### Frontend
-We use Zero Threat AI to run security scan on the front-end. This is what we found
+We use Zero Threat AI to run security scan on the front-end. It seems to be a dynamic web scanning tools. This is what we found.
+![image](https://hackmd.io/_uploads/rywYbLb4kg.png)
+![image](https://hackmd.io/_uploads/B1xpb8-Nyg.png)
+
+- Medium
+    -    Content Security Policy: The only medium vulnerability we found is of Content Security Policy not implemented correctly. This is expected as we have to loosen CPS requirement for MapLibre to function correctly. As such, we can not tighten this header anymore than we already have.
+
+- Low
+    - Reveal Server Hosted Software Running Information: This is irrelevant to us, since the ones hosting our frontend is Cloudflare.
+    - X-Content-Type-Options Header Missing: The browser might try to interpret resources sent as different types than the Content-Type header if this header is not set. This is practically never an issue for us, since we only output plain text or JSON, and it doesn't matter what the browser opinion on this is.
 
 
 ## CI/CD
