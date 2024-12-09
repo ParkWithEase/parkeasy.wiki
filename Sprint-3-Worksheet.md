@@ -1,6 +1,38 @@
 # Worksheet 3
 ## Load Testing
 
+1. Environment and Test cases
+We load tested on microsoft Window 11 Home machine with AMD Ryzen 5 2.2GHz with 8 GB of RAM.
+We used k6, an open-source, developer-friendly, and extensible load testing tool.
+We tested the major API routes, and following are the test cases we used:
+     - User creation and getting profile
+     - Car creation and getting list of user cars
+     - Searching parking spot
+     - Creating of booking
+     - Creating a parking spot
+     - Getting parking spot availability
+     - Getting booking transaction for users
+     
+Link for k6 testing code is available [here](https://github.com/ParkWithEase/parkeasy/tree/main/k6)
+2. provide the test report for load testing.
+ * `user-creation-test.js`: contains tests for creating user and getting profile. Below are the results from our CI pipeline
+![image](https://hackmd.io/_uploads/BJQiBnEE1l.png)
+
+* `car-test.js`: contains tests for creting and getting cars. Before the test, a setup function is called to create test users and collect session ID's. Below are the results from our CI pipeline:
+![image](https://hackmd.io/_uploads/ryjpSn4Eyg.png)
+
+`manual/parkingspot-creation-test.js`: contains tests to create a spot. The setup function creates test users to create spots, we have a `addresses.json` file with sample addresses. Some of the test failed because not all addressed were valid in this file. We can not run this in CI because it hits the external API we use for address validation and we only get 2500 requests a day. Below is the result from testing locally: 
+![image](https://hackmd.io/_uploads/HJjXMhVVJx.png)
+
+`manual/booking-test.js` contains tests for getting parking spots around a locations, fetching availability of spots, booking spots, and getting bookings for a user. Below are the results:
+![image](https://hackmd.io/_uploads/HJO-zh4NJg.png)
+
+
+5. Bottleneck
+Creating a parking spot is the slowest (avg = 372.72 ms and max = 1.81 sec) because we are using an external API for address validation and geocoding. Also, this request has the largest payload and it touches multiple tables in the database.
+7. Did we meet our goals? 
+Our goal is to process 200 requests concurrently in 1 minutes. As such, from the load tests result, we have far exceeded our non-functional requirement. This is thanks to Go code performance and Postgres database. We do have a bottle neck because of external API but that is a hard surface to improve.
+
 ## Security Analysis
 ### Backend
 We selected [GitHub CodeQL](https://codeql.github.com) as our static vulnerability analysis tool of choice.
