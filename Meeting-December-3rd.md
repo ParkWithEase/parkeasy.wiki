@@ -31,7 +31,7 @@ Harkerat
 
 ## Progress Tracking
 
-WIP k6 in CI/CD pipeline 
+WIP k6 in CI/CD pipeline  
 WIP final presentation  
 WIP Backend Booking API     
 WIP Backend Update API  
