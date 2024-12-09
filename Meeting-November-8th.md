@@ -2,11 +2,11 @@
 
 ## Attendance
 
-Khuc Nguyen (Tano)
+Khuc Nguyen (Tano)  
 Hieu Le  
 Jason Zhu  
 Edwin Duong  
-Hritik Punj 
+Hritik Punj  
 Harkerat 
 
 ## Agenda
@@ -32,7 +32,7 @@ Harkerat
 4. Backend also need to get booking done.
 ## Progress Tracking
 
-DONE fixed Svelte Linting Error
+DONE fixed Svelte Linting Error  
 DONE Web front-end parking spot search   
 WIP Android front-end parking spot listing   
 WIP Backend Booking API   
