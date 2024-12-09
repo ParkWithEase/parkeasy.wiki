@@ -1,4 +1,4 @@
-# Meeting Minute November 20th
+# Meeting Minute November 22nd
 
 ## Attendance
 
