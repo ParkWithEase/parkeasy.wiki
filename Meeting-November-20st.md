@@ -2,11 +2,11 @@
 
 ## Attendance
 
-Khuc Nguyen (Tano)
+Khuc Nguyen (Tano)  
 Hieu Le  
 Jason Zhu  
 Edwin Duong  
-Hritik Punj 
+Hritik Punj  
 Harkerat 
 
 ## Agenda
@@ -33,7 +33,7 @@ Harkerat
 
 ## Progress Tracking
 
-DONE technical presentation
+DONE technical presentation  
 WIP Android parking spot with availability  
 WIP Web autocompletion form  
 WIP Backend Booking API     
