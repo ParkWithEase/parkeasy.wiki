@@ -2,11 +2,11 @@
 
 ## Attendance
 
-Khuc Nguyen (Tano)
+Khuc Nguyen (Tano)  
 Hieu Le  
 Jason Zhu  
 Edwin Duong  
-Hritik Punj 
+Hritik Punj   
 Harkerat 
 
 ## Agenda
