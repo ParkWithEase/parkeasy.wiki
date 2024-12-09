@@ -24,9 +24,9 @@ Reading week meeting so I will keep this short.
 
 ## Progress Tracking
 
-WIP technical presentation slide deck
-WIP Android parking spot with availability
-WIP Web autocompletion form
-WIP Backend Booking API   
-WIP Backend Update API
+WIP technical presentation slide deck  
+WIP Android parking spot with availability  
+WIP Web autocompletion form  
+WIP Backend Booking API     
+WIP Backend Update API  
 
